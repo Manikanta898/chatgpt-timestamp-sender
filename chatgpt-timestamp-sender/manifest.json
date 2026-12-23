@@ -1,0 +1,22 @@
+
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Timestamp Sender",
+  "version": "2.0.0",
+  "description": "Send current timestamp to a configured ChatGPT conversation from anywhere in Chrome.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Send timestamp to configured ChatGPT conversation"
+  }
+}

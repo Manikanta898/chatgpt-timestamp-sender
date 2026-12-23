@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Timestamp Sender Settings</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 11px 22px;
+      cursor: pointer;
+    }
+
+    #status {
+      margin-left: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>ChatGPT Timestamp Sender</h2>
+
+  <p>
+    Enter the ChatGPT conversation URL where
+    timestamps should be sent.
+  </p>
+
+  <label for="targetUrl">
+    Source ChatGPT Conversation URL
+  </label>
+
+  <input
+    type="url"
+    id="targetUrl"
+    placeholder="https://chatgpt.com/g/.../c/..."
+  >
+
+  <button id="save">
+    Save URL
+  </button>
+
+  <span id="status"></span>
+
+  <p>
+    The configured conversation must be open in one
+    of your Chrome tabs.
+  </p>
+
+  <script src="options.js"></script>
+
+</body>
+</html>
